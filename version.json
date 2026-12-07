@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.0",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.5.0/AmmoTracker.exe",
-    "notes":  "Firearms page: new Suppressors and Lights sections, kept like Optics - name, serial, value, notes and the gun each one is on (suppressors also have a caliber). They show as tags on the gun card and in the insurance report, firearm report and firearm email. Suppressors that were in the Optics list move over on their own. Optics, suppressor and light rows stack neatly on a phone.",
-    "sha256":  "beef9f8783d3b0b4f406f5d8cc858df9a20a79be8726a9bcb284e1ba37c3274c"
+    "version":  "1.5.1",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.5.1/AmmoTracker.exe",
+    "notes":  "New icons: the colour emoji across the app are replaced with line icons drawn in the theme\u0027s own colours, so they match on every phone and PC. Icon-only buttons are a little larger.",
+    "sha256":  "a0daf0022b286599da11fb56ac0918731a99b5f2a0f1efd52f5be54bbbe1c83e"
 }
