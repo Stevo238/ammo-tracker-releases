@@ -1,6 +1,6 @@
 {
-    "version":  "1.6.0",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.6.0/AmmoTracker.exe",
-    "notes":  "Firearms now have a Value: shown on the gun card, in the insurance report with a firearms total, in the firearm report and the Firearms CSV. Gun card buttons sit in two tidy rows. Phone fixes: the Dashboard stock list shows its round counts again, Range Day start-session fits the screen, and the Purchases shopping list reads on one line per caliber.",
-    "sha256":  "d52c15f4c52019ecfd9f9aebc56d0fa82dc87e9c93eda72998c3ec1961c663f9"
+    "version":  "1.7.0",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.7.0/AmmoTracker.exe",
+    "notes":  "Polish: the browser pop-ups (confirm, reset count, rename, cleaning date) are now themed dialogs with a real date picker. On a phone, Inventory, Purchases and Range Trip History read as stacked cards instead of sideways tables, and the open tab stays in view. Purchases shows the newest 40 with a SHOW ALL button. Burn Rate falls back to the all-time average for calibers not used in the last 12 months. Recent Activity names primers, powder and bullets. Date boxes default to today on this device\u0027s clock.",
+    "sha256":  "eb0f185fbbfb1efd4d35487c6b903b0a090177a1fae1d66395fcd3f43f561a30"
 }
