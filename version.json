@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.1",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.8.1/AmmoTracker.exe",
-    "notes":  "The loadout screen now calls out the barrel and the trigger group next to the gun, like the optic, muzzle and light: barrel with its twist, thread and bullet weight, and the trigger. They come from the gun\u0027s Specs lines - tap either one to edit.",
-    "sha256":  "7210d7caf34595dc8ef09e186f5fb799ec24262e9f9ced6ac0edfce3b739ef21"
+    "version":  "1.8.2",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.8.2/AmmoTracker.exe",
+    "notes":  "Loadout screen is now consistent: the barrel and trigger group are drawn in amber on the gun and their boxes match the Optic, Muzzle and Light boxes. Anything not set stays grey with a dashed box.",
+    "sha256":  "c8ffa6a63c216432ec2524476011862f4350c0c8abb447a2be74c50a038cf79a"
 }
