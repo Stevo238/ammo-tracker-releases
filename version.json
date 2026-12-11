@@ -1,6 +1,6 @@
 {
-    "version":  "1.7.0",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.7.0/AmmoTracker.exe",
-    "notes":  "Polish: the browser pop-ups (confirm, reset count, rename, cleaning date) are now themed dialogs with a real date picker. On a phone, Inventory, Purchases and Range Trip History read as stacked cards instead of sideways tables, and the open tab stays in view. Purchases shows the newest 40 with a SHOW ALL button. Burn Rate falls back to the all-time average for calibers not used in the last 12 months. Recent Activity names primers, powder and bullets. Date boxes default to today on this device\u0027s clock.",
-    "sha256":  "eb0f185fbbfb1efd4d35487c6b903b0a090177a1fae1d66395fcd3f43f561a30"
+    "version":  "1.8.0",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.8.0/AmmoTracker.exe",
+    "notes":  "Firearms page rebuilt as a gun rack and loadout screen. The page is now one slim row per gun with a drawing of it and three lights for its Optic, Muzzle and Light slots. Tap a gun for its loadout screen: the gun with its gear drawn on it, the three slots, specs, round counts and the usual buttons. Tap a slot to pick what goes on the gun - picking gear that is on another gun moves it. New per-gun Specs (barrel, twist, thread, bullet weight, trigger and any line you add) and a Drawing choice in the gun editor. Optics, Suppressors and Lights lists are folded under All Gear.",
+    "sha256":  "5a9a3b95d14752deeba422bfd33c99d2594a63435853587e4cde6dbbb37caa86"
 }
