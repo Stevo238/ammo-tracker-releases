@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.3",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.8.3/AmmoTracker.exe",
-    "notes":  "Fixed the trigger on the gun drawings and the trigger icon - the blade now curves toward the muzzle, the right way round.",
-    "sha256":  "1979da62b7c387c7f85da99352c6c9d94b87821bb8437987366e11bf6438d7ef"
+    "version":  "1.8.4",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.8.4/AmmoTracker.exe",
+    "notes":  "Extras are now drawn on the gun too: iron sights (canted, offset or backup), a vertical foregrip, a side saddle and a sling, next to the bipod that was already drawn. The drawing reads the gun\u0027s accessory names, so any gun with those extras ticked shows them.",
+    "sha256":  "0df6ec7157e70137693d76e94093172a2e8a673cb8a1340e724d5f4638b313eb"
 }
