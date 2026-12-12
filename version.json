@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.1",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.9.1/AmmoTracker.exe",
-    "notes":  "New: a box card for store-bought ammo. Open any item on the Inventory page (EDIT) and press PRINT CARD. It prints a small card with the caliber, maker, bullet and a fresh barcode you can stick on the box when the original is worn.",
-    "sha256":  "6bbea26bc163fc6441245c5b6a7c915f71eab954bbdc830086ccbbfcc10f01e0"
+    "version":  "1.9.2",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.9.2/AmmoTracker.exe",
+    "notes":  "The gun drawings are re-proportioned from real measurements: the ARs get a shorter receiver and a longer handguard and barrel, the bolt rifles, 10/22s and shotguns get a shorter stock and a longer barrel, and the pistol gets a shorter slide over a full-height grip.",
+    "sha256":  "8720b511c43e02b6a83b59b4453a9126dfe026f37e983a3f9d49be0c9483377f"
 }
