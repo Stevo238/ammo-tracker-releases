@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.3",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.9.3/AmmoTracker.exe",
-    "notes":  "The gun editor no longer suggests a Bullet weight spec line. Specs are for hard facts about the gun.",
-    "sha256":  "f56494415c1cd470e4e8031b278ae28a9a8c145d0bda6850fd6336b7c76c3b41"
+    "version":  "1.10.0",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.10.0/AmmoTracker.exe",
+    "notes":  "New: bullet stability check. Give a bullet its length (on the ammo item, or on the reloading bullet) and a velocity, and every rifle with a Twist in its specs rates it: Stable, Marginal or Unstable, with the stability number. It shows in each gun\u0027s Ammo list and on reloading recipes. Nothing is guessed: no length or no velocity means no rating.",
+    "sha256":  "c85d3b66a96c0acdde410065340dfa373ae95f7c14ee06a6f69f4d82f1a7aba9"
 }
