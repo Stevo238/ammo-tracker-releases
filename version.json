@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.5",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.8.5/AmmoTracker.exe",
-    "notes":  "The AR drawings now look like an AR: a straight magazine in a proper magazine well, a flat trigger guard, an upright pistol grip and a collapsible stock on a buffer tube. Extras are drawn on the gun too: iron sights (canted, offset or backup), a vertical foregrip, a side saddle and a sling, next to the bipod.",
-    "sha256":  "6afd254ef590f5d9ab3503d377a427dcab355a6bf8fa8caad3ac8b4aeb30049e"
+    "version":  "1.8.6",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.8.6/AmmoTracker.exe",
+    "notes":  "The lever action drawing now shows a real lever: the loop under the grip, a flat guard under the trigger, an exposed hammer and a barrel band.",
+    "sha256":  "bc1ca6415076fab6b96b4affd61fe723d62bc1852b2e95d326e21940473bfdae"
 }
