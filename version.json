@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.8",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.8.8/AmmoTracker.exe",
-    "notes":  "The lever action drawing now has the right proportions: a shorter stock and a longer barrel, matched to the real rifle\u0027s measurements.",
-    "sha256":  "59d73842b00d77805aae11f3d74aea65d74700858397a8eb7f5966716a0b5bbf"
+    "version":  "1.9.0",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.9.0/AmmoTracker.exe",
+    "notes":  "New: a printable ammo card for the box. On the Reloading page each recipe has a printer button, and each finished lot has a CARD link. The card shows the full load, its barcode to scan, and Lot / Loaded / Rounds lines (filled in when printed from a lot, blank to write on otherwise). The Range Day planner now asks which lot a handload comes from. Handloads are named by powder and charge instead of all being called the same thing. On a phone the Inventory cards are shorter.",
+    "sha256":  "9fcf8748da39b2deaf27aeb4eb94c7870d1dcff3e5feca19d66d4b71208691ff"
 }
