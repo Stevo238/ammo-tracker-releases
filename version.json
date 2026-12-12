@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.2",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.9.2/AmmoTracker.exe",
-    "notes":  "The gun drawings are re-proportioned from real measurements: the ARs get a shorter receiver and a longer handguard and barrel, the bolt rifles, 10/22s and shotguns get a shorter stock and a longer barrel, and the pistol gets a shorter slide over a full-height grip.",
-    "sha256":  "8720b511c43e02b6a83b59b4453a9126dfe026f37e983a3f9d49be0c9483377f"
+    "version":  "1.9.3",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.9.3/AmmoTracker.exe",
+    "notes":  "The gun editor no longer suggests a Bullet weight spec line. Specs are for hard facts about the gun.",
+    "sha256":  "f56494415c1cd470e4e8031b278ae28a9a8c145d0bda6850fd6336b7c76c3b41"
 }
