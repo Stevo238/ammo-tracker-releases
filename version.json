@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.6",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.8.6/AmmoTracker.exe",
-    "notes":  "The lever action drawing now shows a real lever: the loop under the grip, a flat guard under the trigger, an exposed hammer and a barrel band.",
-    "sha256":  "bc1ca6415076fab6b96b4affd61fe723d62bc1852b2e95d326e21940473bfdae"
+    "version":  "1.8.7",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.8.7/AmmoTracker.exe",
+    "notes":  "The lever action is redrawn: a straight-grip stock, a large loop lever tucked up under the grip, a small hammer, a short barrel and a full-length magazine tube.",
+    "sha256":  "bb95670490669a12702e0dbf4a455dd2e1129e0c63ddab0842292a947ff73409"
 }
