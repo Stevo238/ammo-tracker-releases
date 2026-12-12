@@ -1,6 +1,6 @@
 {
-    "version":  "1.11.0",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.11.0/AmmoTracker.exe",
-    "notes":  "Ammo and reloading components can now be stored in more than one place. In the item editor, Location is a list to tick (Can 1, Can 2...) with a box to add a new one, so 9mm can show as in two cans. Searching the inventory for a can lists everything in it. The app keeps one total per item; it does not count rounds per can.",
-    "sha256":  "890358c721708b47f1ab094f6d886e5bf3dae754d749b56ba3d7d4e781c33e5c"
+    "version":  "1.12.0",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.12.0/AmmoTracker.exe",
+    "notes":  "Can sheets: a printable page for each ammo can.\n\n- Settings \u003e Storage Locations: the printer beside a place prints its sheet - the place name in big letters, then everything ticked for it (ammo by caliber, then powder, primers and bullets), each with its barcode to scan.\n- PRINT ALL SHEETS prints one page per place in one go.\n- The sheet lists what is in the can, not how many - the app keeps one total per item.",
+    "sha256":  "313a0f4bc2ff3eba6839b2ece3bd215241afa7fc880960b85adf43d38dbfedfc"
 }
