@@ -1,6 +1,6 @@
 {
-    "version":  "1.13.2",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.13.2/AmmoTracker.exe",
+    "version":  "1.13.3",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.13.3/AmmoTracker.exe",
     "notes":  "Undo takes back exactly the entry you picked.\n\n- Two guns, same ammo, same count, same day: Undo now takes the rounds off the right gun.\n- Undoing a reload puts the primers, brass, powder and bullets back in stock, not just one line.\n- Changing the mail server asks for the app password again.",
-    "sha256":  "b21fbaa6d068056ed0a99e7a144db138aee724ff36a341dd243e05945d5fb58f"
+    "sha256":  "41df79841dfe34b90070d212fe6c3b694a55fa0e7b55c7e3499c0a052c0aa3f8"
 }
