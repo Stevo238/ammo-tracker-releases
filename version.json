@@ -1,6 +1,6 @@
 {
-    "version":  "1.13.0",
-    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.13.0/AmmoTracker.exe",
-    "notes":  "Firearms: the gun drawings are now game-style 3D pictures.\n\n- Each gun has its own picture, and the optic, suppressor, light, grip, bipod, sling, iron sights and side saddle on it are separate layers. Change what is on a gun and its picture changes.\n- Guns without their own picture get the one for their shape; gear without its own gets the closest kind.",
-    "sha256":  "2add1cf4d5add64f8c53ca1dddb789611d6ff2647cbaaa0748a8ee504290e819"
+    "version":  "1.13.1",
+    "url":  "https://github.com/Stevo238/ammo-tracker-releases/releases/download/v1.13.1/AmmoTracker.exe",
+    "notes":  "Undo takes back exactly the entry you picked.\r\n\r\n- Two guns, same ammo, same count, same day: Undo now takes the rounds off the right gun.\r\n- Undoing a reload puts the primers, brass, powder and bullets back in stock, not just one line.",
+    "sha256":  "33db22f25d47ef7d1e84552a1708fea0fb04313473ddc161e1d3ac1bc78d79c4"
 }
